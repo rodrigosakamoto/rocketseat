@@ -8,7 +8,7 @@
 ## 🚀 Sobre o desafio
 
 <p>Segundo desafio do GoStack 11 para aprimorar os conceitos de Node.js</p>
-<p>Aplicação para armazenar repositórios do seu portifólio, que iá permitir a criação, listagem, autalização e remoção de repositórios, e além disso permitir que os repositórios possam receber "likes".</p>
+<p>Aplicação para armazenar repositórios do seu portifólio, que irá permitir a criação, listagem, autalização e remoção de repositórios, e além disso permitir que os repositórios possam receber "likes".</p>
 
 ## 🔧 Tecnologias
 <p>Esse projeto foi desenvolvido com as seguintes tecnologias:</p>
