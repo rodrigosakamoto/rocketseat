@@ -23,6 +23,10 @@ Frontend
 - [Babel](https://babeljs.io/)
 - [Webpack](https://webpack.js.org/)
 
+Mobile
+- [React Native](https://reactnative.dev/)
+- [Axios](https://github.com/axios/axios)
+
 ## 💾 Instalação
 
 ```bash
@@ -41,4 +45,10 @@ $ yarn dev
 $ cd frontend
 $ yarn
 $ yarn dev
+
+# Para iniciar o app mobile
+$ cd mobile
+$ yarn
+$ react-native run-android
+$ yarn start
 ```
