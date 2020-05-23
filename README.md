@@ -2,7 +2,7 @@
   <img src=".github/logo.png" alt="GoStack">
 </h1>
 
-<h2 align="center">Desafio 04: Conceitos de React Native</h2>
+<h3 align="center">Desafio 04: Conceitos de React Native</h3>
 
 
 ## 🚀 Sobre o desafio
@@ -21,15 +21,15 @@
 
 ```bash
 # Clone o repositório
-https://github.com/rodrigosakamoto/bootcamp-desafio-conceitos-react-native.git
+https://github.com/rodrigosakamoto/react-native-conceitos.git
 
 # Em seguida execute:
-$ cd bootcamp-desafio-conceitos-react-native
+$ cd react-native-conceitos
 
 $ yarn
 
 # Para iniciar a aplicação
-$ react-native run-android
+$ yarn android
 $ yarn start
 $ adb reverse tcp:3333 tcp:3333
 
