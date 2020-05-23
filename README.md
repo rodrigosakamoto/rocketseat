@@ -2,7 +2,7 @@
   <img src=".github/logo.png" alt="GoStack">
 </h1>
 
-<h2 align="center">Desafio 02: Conceitos de Node.js</h2>
+<h3 align="center">Desafio 02: Conceitos de Node.js</h3>
 
 
 ## 🚀 Sobre o desafio
@@ -13,19 +13,18 @@
 ## 🔧 Tecnologias
 <p>Esse projeto foi desenvolvido com as seguintes tecnologias:</p>
 
-- [Node.js]()
-- [Express]()
-- [Nodemon]()
-- [Jest]()
+- [Node.js](https://nodejs.org/en/)
+- [Express](https://expressjs.com/pt-br/)
+- [Nodemon](https://nodemon.io/)
 
 ## 💾 Instalação
 
 ```bash
 # Clone o repositório
-https://github.com/rodrigosakamoto/bootcamp-desafio-conceitos-nodejs.git
+https://github.com/rodrigosakamoto/nodejs-conceitos.git
 
 # Em seguida execute:
-$ cd bootcamp-desafio-conceitos-nodejs
+$ cd nodejs-conceitos
 
 $ yarn
 
