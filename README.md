@@ -2,7 +2,7 @@
   <img src=".github/logo.png" alt="GoStack">
 </h1>
 
-<h2 align="center">Desafio 03: Conceitos de ReactJS</h2>
+<h3 align="center">Desafio 03: Conceitos de ReactJS</h3>
 
 
 ## 🚀 Sobre o desafio
@@ -23,10 +23,10 @@
 
 ```bash
 # Clone o repositório
-https://github.com/rodrigosakamoto/bootcamp-desafio-conceitos-reactjs.git
+https://github.com/rodrigosakamoto/reactjs-conceitos.git
 
 # Em seguida execute:
-$ cd bootcamp-desafio-conceitos-reactjs
+$ cd reactjs-conceitos
 
 $ yarn
 
